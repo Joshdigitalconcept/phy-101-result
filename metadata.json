@@ -1,0 +1,6 @@
+{
+  "name": "PHY 102 Result Checker",
+  "description": "An official-looking Physics 102 semester results portal. It's a hilarious prank that displays a random grade followed by a classic 'Gotcha!'.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
