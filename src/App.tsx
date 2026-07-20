@@ -194,7 +194,7 @@ export default function App() {
                   <span className="w-1.5 h-1.5 rounded-full bg-green-500"></span> Semester Results v4.2
                 </div>
                 <h2 className="text-4xl md:text-5xl font-black tracking-tight text-white">
-                  PHY 102 Results
+                  PHY 101 Results
                 </h2>
                 <p className="text-slate-400 text-sm max-w-md mx-auto">
                   Department of Physics • First Semester Examination
@@ -244,7 +244,7 @@ export default function App() {
                     className="w-full mt-4 py-4 rounded-xl bg-white text-slate-950 font-black uppercase tracking-widest text-xs hover:bg-slate-100 shadow-xl shadow-white/5 transition-all duration-200 cursor-pointer flex items-center justify-center space-x-2"
                   >
                     <Search className="h-4 w-4" />
-                    <span>Check PHY 102 Result</span>
+                    <span>Check PHY 101 Result</span>
                   </button>
                 </form>
               </div>
@@ -256,7 +256,7 @@ export default function App() {
                   className="inline-flex items-center gap-1.5 text-xs text-slate-400 hover:text-white transition-all font-medium cursor-pointer"
                 >
                   <Sparkles className="h-3.5 w-3.5 text-blue-400" />
-                  <span>Want to prank a friend? Set specific grade</span>
+                  <span>Share to friends</span>
                 </button>
               </div>
             </motion.div>
